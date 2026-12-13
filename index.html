@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PinkGummyBear</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar wrap">
+    <a href="#top"><img src="assets/logo.png" alt="P.G.B." width="34" height="45"></a>
+    <nav>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#playground">Games &amp; tools</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <!-- The logo nods off when nothing happens, and wakes up when you move -->
+        <button class="mascot" id="mascot" type="button" aria-label="Wake the bear">
+          <img src="assets/logo.png" alt="P.G.B. logo: a pink bear head" width="394" height="520">
+          <span class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>
+        </button>
+
+        <h1>Pink Gummy Bear</h1>
+        <p class="lede">Apps, games and small tools.</p>
+        <div class="buttons">
+          <a class="btn btn-pink" href="#projects">See the projects</a>
+          <a class="btn" href="#playground">Games &amp; tools</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="latest" id="latest">
+      <div class="wrap">
+        <p class="latest-title">Latest</p>
+        <ul id="latest-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="grid grid-big" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section blush" id="playground">
+      <div class="wrap">
+        <h2>Games &amp; tools</h2>
+        <div class="grid grid-small" id="playground-grid"></div>
+
+        <details class="older" id="older">
+          <summary id="older-title">Older things</summary>
+          <div class="grid grid-small" id="older-grid"></div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo.png" alt="P.G.B. logo" width="394" height="520">
+    <p>&copy; 2026 PinkGummyBear</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="site.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
