@@ -121,7 +121,7 @@ const projects = [
 ];
 
 const playground = [
-  { name: "2048", text: "Soft pink 2048 with a sleepy start screen. Plays in your browser.", tags: ["python", "pygame"], updated: "2026-12-31", live: "", download: "", repo: "https://github.com/PinkGummyBear/2048_Game" },
+  { name: "2048", text: "Soft pink 2048 with a sleepy start screen. Plays in your browser.", tags: ["python", "pygame"], updated: "2027-01-01", live: "https://pinkgummybear.github.io/2048_Game/", download: "", repo: "https://github.com/PinkGummyBear/2048_Game" },
   { name: "Simple Dino", text: "The dino game, even simpler.", tags: ["python"], updated: "2024-02-12", pinned: true, live: "", download: "", repo: "https://github.com/PinkGummyBear/Simple_Dino" },
   { name: "Tic-Tac-Toe", text: "Tic-tac-toe that can run its own server.", tags: ["python"], updated: "2025-05-10", pinned: true, live: "", download: "", repo: "https://github.com/PinkGummyBear/TicTacToe" },
   { name: "Snake", text: "The easiest game to ever make: the snake.", tags: ["javascript"], updated: "2025-02-21", pinned: true, live: "https://snake-1-s6uz.onrender.com", download: "", repo: "" },
